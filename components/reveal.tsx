@@ -20,7 +20,6 @@ export function Reveal({ children, className = "" }: RevealProps) {
     }
 
     if (window.matchMedia("(prefers-reduced-motion: reduce)").matches) {
-      setIsVisible(true);
       return;
     }
 
