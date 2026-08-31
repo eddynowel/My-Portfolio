@@ -1,0 +1,25 @@
+<svg width="1280" height="1600" viewBox="0 0 1280 1600" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="1280" height="1600" fill="#F5EFE7"/>
+  <ellipse cx="658" cy="640" rx="360" ry="376" fill="#ECE3D8"/>
+  <path d="M591 435C591 365.964 646.964 310 716 310H736C805.036 310 861 365.964 861 435V602H591V435Z" fill="#292626"/>
+  <path d="M488 1220C488 1045.2 629.696 903.5 804.5 903.5C979.304 903.5 1121 1045.2 1121 1220V1600H488V1220Z" fill="#D7C6B8"/>
+  <path d="M451 1600C451 1327.18 672.18 1106 945 1106H1095C1196.62 1106 1279 1188.38 1279 1290V1600H451Z" fill="#CBB6A6"/>
+  <path d="M277 1600C277 1268.08 546.08 999 878 999H952C1053.62 999 1136 1081.38 1136 1183V1600H277Z" fill="#E3D4C7"/>
+  <path d="M619 682C619 563.261 715.261 467 834 467C952.739 467 1049 563.261 1049 682V784C1049 902.739 952.739 999 834 999C715.261 999 619 902.739 619 784V682Z" fill="#E6D8CB"/>
+  <path d="M721 612C721 557.324 765.324 513 820 513H848C902.676 513 947 557.324 947 612V676H721V612Z" fill="#1E1C1C"/>
+  <ellipse cx="759" cy="702" rx="39" ry="36" fill="#F4EEE8"/>
+  <ellipse cx="911" cy="702" rx="39" ry="36" fill="#F4EEE8"/>
+  <path d="M786 772C818.667 787.333 851.333 787.333 884 772" stroke="#8F7567" stroke-width="12" stroke-linecap="round"/>
+  <path d="M768 845C816 875.667 863.333 875.667 910 845" stroke="#4A3B36" stroke-width="15" stroke-linecap="round"/>
+  <path d="M720 682C741.167 659.5 767.333 648.25 798.5 648.25C829.667 648.25 855.833 659.5 877 682" stroke="#2B2626" stroke-width="10" stroke-linecap="round"/>
+  <path d="M868 682C889.167 659.5 915.333 648.25 946.5 648.25C977.667 648.25 1003.83 659.5 1025 682" stroke="#2B2626" stroke-width="10" stroke-linecap="round"/>
+  <circle cx="776" cy="702" r="58" stroke="#1F1D1D" stroke-width="12"/>
+  <circle cx="923" cy="702" r="58" stroke="#1F1D1D" stroke-width="12"/>
+  <path d="M834 702H866" stroke="#1F1D1D" stroke-width="10" stroke-linecap="round"/>
+  <path d="M829 612C784.761 612 749.441 573.198 742.5 523.75C782.827 501.498 821.427 490.372 858.3 490.372C913.194 490.372 954.014 518.367 980.759 574.357C936.115 617.452 885.862 639 829 639V612Z" fill="#2C2827"/>
+  <path d="M693 979C723.333 1054.33 769.667 1092 832 1092C894.333 1092 946 1054.33 987 979" stroke="#D0BFAF" stroke-width="20" stroke-linecap="round"/>
+  <path d="M639 1123C711.372 1154.74 776.039 1170.61 833 1170.61C889.961 1170.61 952.294 1154.74 1020 1123" stroke="#B19A89" stroke-width="14" stroke-linecap="round"/>
+  <path d="M571 415C618.743 352.891 684.886 321.837 769.429 321.837C853.971 321.837 930.352 353.922 998.571 418.092" stroke="#3A3432" stroke-width="20" stroke-linecap="round"/>
+  <path d="M538 1295H1125" stroke="#1D1918" stroke-opacity="0.15" stroke-width="2"/>
+  <path d="M533 1378H1048" stroke="#1D1918" stroke-opacity="0.1" stroke-width="2"/>
+</svg>
