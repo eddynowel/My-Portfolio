@@ -428,17 +428,17 @@ const ascendraMobilePortal: Project = {
   slug: "ascendra-mobile-portal-ui-ux",
   title: "Ascendra Mobile and Portal UI/UX",
   summary:
-    "Designed connected mobile and portal experiences that help users move through Ascendra's key workflows with clarity.",
+    "Designed connected mobile and portal experiences for an MLM platform, helping members manage referrals, track team growth, and follow their progress.",
   role: "UX/UI Designer",
   tools: ["Figma", "FigJam", "Prototype"],
-  backgroundLead: "Connecting Ascendra's mobile and portal experience.",
+  backgroundLead: "Making network growth easier to understand and manage.",
   challenge:
-    "Ascendra needed mobile and portal experiences that make important workflows easier to understand and complete.",
+    "Ascendra needed a clear digital experience for an MLM model, where members could manage referrals, follow team growth, and understand their progress.",
   context:
-    "The challenge was creating a consistent experience across different devices, user needs, and levels of task complexity.",
-  contributionLead: "Designing a consistent experience across platforms.",
+    "The challenge was connecting member, team, and progress information across mobile and portal without overwhelming users.",
+  contributionLead: "Turning a complex network into a clearer member experience.",
   contributionBody:
-    "I designed the UI/UX for Ascendra's mobile and portal experiences, connecting user journeys, information architecture, interface patterns, and interactive prototypes into a cohesive product experience.",
+    "I designed the UI/UX for Ascendra's mobile and portal experiences, translating referral and team-management workflows into clear journeys, information architecture, interface patterns, and interactive prototypes.",
   focus: ["Product UX", "Mobile & Web UI", "User Flows", "Information Architecture", "Prototyping", "Design Systems"],
   constraints: [
     "Keep the experience consistent across mobile and portal surfaces",
