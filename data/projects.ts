@@ -193,6 +193,66 @@ const projectEntries: Project[] = [
       "This work taught me that a design system succeeds when it removes ambiguity from everyday shipping, not when it tries to solve every pattern at once.",
     featured: true,
   },
+  {
+    slug: "ascendra-landing-page-dev",
+    title: "Ascendra Landing Page Dev",
+    summary:
+      "Designed and developed a focused landing page that introduces Ascendra and guides visitors toward its core experience.",
+    role: "UI/UX Designer + Front-end Developer",
+    timeline: "TBD",
+    tools: ["Figma", "React", "Next.js"],
+    coverImage: "/assets/brand/Ascendra_project.png",
+    backgroundLead: "Making Ascendra clear, credible, and easy to explore.",
+    challenge:
+      "Ascendra needed a landing page that could explain its value clearly while giving visitors a confident path into the product.",
+    context:
+      "The experience needed to balance a strong first impression with clear information hierarchy across desktop, tablet, and mobile.",
+    contributionLead: "Shaping the product story from design to implementation.",
+    contributionBody:
+      "I designed and developed the Ascendra landing page, translating the product story into a structured, responsive experience. I focused on content hierarchy, interface direction, reusable components, and a polished front-end implementation.",
+    focus: ["UI/UX Design", "Visual Design", "Responsive Design", "Prototyping", "Front-End Development"],
+    constraints: [
+      "Make the product value understandable at a glance",
+      "Create a flexible layout that scales across screen sizes",
+      "Keep the visual system consistent from design through implementation",
+    ],
+    processSections: [
+      {
+        title: "Understand",
+        summary:
+          "Defined Ascendra's audience, product value, and the key actions the landing page needed to support.",
+        bullets: [],
+      },
+      {
+        title: "Structure",
+        summary:
+          "Organized the page around a clear narrative that moves visitors from context to value to action.",
+        bullets: [],
+      },
+      {
+        title: "Design",
+        summary:
+          "Developed the visual direction, responsive layouts, content hierarchy, and reusable interface patterns.",
+        bullets: [],
+      },
+      {
+        title: "Prototype & refine",
+        summary:
+          "Reviewed key interactions and refined spacing, responsiveness, and clarity across screen sizes.",
+        bullets: [],
+      },
+      {
+        title: "Develop",
+        summary:
+          "Translated the final direction into a responsive front-end experience aligned with the approved design.",
+        bullets: [],
+      },
+    ],
+    outcomes: [],
+    reflection:
+      "A strong landing page earns attention quickly, then gives people enough clarity to decide what to do next.",
+    featured: true,
+  },
 ];
 
 const estoryaMobileApp: Project = {
@@ -363,6 +423,71 @@ const komunitreeApp: Project = {
   ],
 };
 
+const ascendraMobilePortal: Project = {
+  ...projectEntries[3],
+  slug: "ascendra-mobile-portal-ui-ux",
+  title: "Ascendra Mobile and Portal UI/UX",
+  summary:
+    "Designed connected mobile and portal experiences that help users move through Ascendra's key workflows with clarity.",
+  role: "UX/UI Designer",
+  tools: ["Figma", "FigJam", "Prototype"],
+  backgroundLead: "Connecting Ascendra's mobile and portal experience.",
+  challenge:
+    "Ascendra needed mobile and portal experiences that make important workflows easier to understand and complete.",
+  context:
+    "The challenge was creating a consistent experience across different devices, user needs, and levels of task complexity.",
+  contributionLead: "Designing a consistent experience across platforms.",
+  contributionBody:
+    "I designed the UI/UX for Ascendra's mobile and portal experiences, connecting user journeys, information architecture, interface patterns, and interactive prototypes into a cohesive product experience.",
+  focus: ["Product UX", "Mobile & Web UI", "User Flows", "Information Architecture", "Prototyping", "Design Systems"],
+  constraints: [
+    "Keep the experience consistent across mobile and portal surfaces",
+    "Make complex workflows easier to scan and complete",
+    "Create reusable patterns that support future product growth",
+  ],
+  processSections: [
+    {
+      title: "Understand",
+      summary:
+        "Reviewed user needs, product requirements, and the workflows that needed to work across mobile and portal experiences.",
+      bullets: [],
+    },
+    {
+      title: "Map",
+      summary:
+        "Mapped the key journeys and connections between mobile actions, portal tasks, and shared account information.",
+      bullets: [],
+    },
+    {
+      title: "Structure",
+      summary:
+        "Organized navigation, content, and information hierarchy to make important actions easier to find.",
+      bullets: [],
+    },
+    {
+      title: "Design",
+      summary:
+        "Created responsive interfaces and reusable components that maintain a consistent visual and interaction language.",
+      bullets: [],
+    },
+    {
+      title: "Prototype & validate",
+      summary:
+        "Connected the core flows into prototypes and refined them through feedback, usability review, and design iteration.",
+      bullets: [],
+    },
+    {
+      title: "Handoff",
+      summary:
+        "Prepared developer-ready screens, interaction references, and reusable patterns for implementation.",
+      bullets: [],
+    },
+  ],
+  outcomes: [],
+  reflection:
+    "Cross-platform products feel simpler when the same logic, language, and visual cues follow users wherever they work.",
+};
+
 export const projects: Project[] = [
   projectEntries[0],
   estoryaMobileApp,
@@ -370,6 +495,8 @@ export const projects: Project[] = [
   pcgaMobileApp,
   projectEntries[2],
   komunitreeApp,
+  projectEntries[3],
+  ascendraMobilePortal,
 ];
 
 export const featuredProjects = projects.filter((project) => project.featured);
