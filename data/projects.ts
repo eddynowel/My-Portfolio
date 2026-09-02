@@ -199,7 +199,7 @@ const projectEntries: Project[] = [
     summary:
       "Designed and developed a focused landing page that introduces Ascendra and guides visitors toward its core experience.",
     role: "UI/UX Designer + Front-end Developer",
-    timeline: "TBD",
+    timeline: "1 week",
     tools: ["Figma", "React", "Next.js"],
     coverImage: "/assets/brand/Ascendra_project.png",
     backgroundLead: "Making Ascendra clear, credible, and easy to explore.",
@@ -430,6 +430,7 @@ const ascendraMobilePortal: Project = {
   summary:
     "Designed connected mobile and portal experiences for an MLM platform, helping members manage referrals, track team growth, and follow their progress.",
   role: "UX/UI Designer",
+  timeline: "2 Months",
   tools: ["Figma", "FigJam", "Prototype"],
   backgroundLead: "Making network growth easier to understand and manage.",
   challenge:
